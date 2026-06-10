@@ -103,6 +103,13 @@ section{
     margin-bottom:40px;
     color:#2563eb;
 }
+.section-title-c{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:10px;
+    color:#2563eb;
+} 
+
 
 .about {
     background: #F8FAFC;
@@ -287,7 +294,8 @@ section{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
     gap:20px;
-    margin-bottom:40px;
+    margin-bottom:10px;
+    margin-top:15px;
 }
 
 .contact-box{
@@ -307,8 +315,9 @@ section{
 }
 
 .contact-box h3{
-    color:#2563eb;
+    color:#333333;
     margin-bottom:10px;
+   
 }
 
 .contact-box p,
@@ -321,11 +330,29 @@ section{
 .contact-box a:hover{
     color:#2563eb;
 }
+.fa-envelope{
+    color:#6495057;
+     margin-right:5px;
+    
+}
+.fa-github{
+color:#6495057;
+     margin-right:5px;
+    
+}
+.fa-linkedin{
+    color:#6495057;
+     margin-right:5px;
+    
+}
+.box{
+    margin-top:70px;
+}
 
 footer{
     text-align:center;
     background:#111827;
     color:white;
-    padding:20px;
-    
+    padding:20px;    
 }
+
